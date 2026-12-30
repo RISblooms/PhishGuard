@@ -1,0 +1,2 @@
+# PhishGuard
+AI-Based Phishing Email Detection System
