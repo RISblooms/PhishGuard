@@ -1,0 +1,21 @@
+subject,body,label
+Account verification required,Your account will be suspended today. Verify your password at http://example.test/login,phishing
+Your package is ready,Your order has shipped. Track it using the order page in your account.,safe
+Urgent payroll update,"Open this link now to confirm your bank details and claim your salary bonus,http://fake.test",phishing
+Meeting notes,Please find the notes from our team meeting attached in the shared workspace.,safe
+Unusual sign in alert,We noticed a sign in attempt. Visit http://secure-check.test and enter your password immediately,phishing
+Library opening hours,The library will close at 6 PM this Friday. Thank you.,safe
+Congratulations you won,"You have won a prize. Pay a small fee and submit your card number to receive it,http://prize.test",phishing
+Project status update,The project review is scheduled for Monday at 10 AM in room 204.,safe
+Password expires today,Your mailbox password expires. Confirm your login credentials at http://mail-update.test,phishing
+Invoice for your records,Attached is the invoice for the services discussed last week. Contact our office with questions.,safe
+Immediate action required,"Your account is locked. Click here to restore access and avoid permanent closure,http://restore.test",phishing
+Thanks for your application,We received your application and will contact you after the review.,safe
+Verify your identity now,Send your one time password to complete verification and prevent account closure,phishing
+Weekly newsletter,Here are this week's community announcements and upcoming events.,safe
+Refund pending,Your refund is waiting. Enter your card number and banking password at http://refund.test,phishing
+Class timetable,The updated class timetable is available on the student portal.,safe
+Security team notice,Download this urgent attachment and enable macros to protect your computer,phishing
+Appointment confirmation,This message confirms your appointment for Thursday afternoon.,safe
+Final warning,Failure to verify your account immediately will result in suspension. Login at http://verify-now.test,phishing
+Team lunch,Would you like to join the team for lunch tomorrow at noon?,safe
